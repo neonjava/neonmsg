@@ -10,8 +10,8 @@ accent-color: "<#55ffff>"
 # Message format styles
 # Available placeholders: {sender}, {receiver}, {message}, {base}, {accent}
 format:
-  send: "{base}[{accent}Msg{base}] To {accent}{receiver}{base} » {accent}{message}"
-  receive: "{base}[{accent}Msg{base}] From {accent}{sender}{base} « {accent}{message}"
+  send: "To {accent}{receiver}{base} » {accent}{message}"
+  receive: "From {accent}{sender}{base} « {accent}{message}"
   spy: "{base}[{accent}Spy{base}] {sender} -> {receiver}: {message}"
 
 # Sounds played on message receipt
