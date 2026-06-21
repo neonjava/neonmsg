@@ -134,6 +134,10 @@ public class NeonMsg extends JavaPlugin implements CommandExecutor, TabCompleter
         }
 
         if (command.getName().equalsIgnoreCase("devmsg")) {
+            if (!player.hasPermission("neonmsg.admin")) {
+                player.sendMessage(MiniMessage.miniMessage().deserialize("<red>You do not have permission to use this command.</red>"));
+                return true;
+            }
             if (args.length < 2) {
                 player.sendMessage(MiniMessage.miniMessage().deserialize("<red>Usage: /devmsg <player> <message></red>"));
                 return true;

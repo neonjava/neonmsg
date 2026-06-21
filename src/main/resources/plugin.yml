@@ -10,18 +10,14 @@ commands:
   msg:
     description: Send a private message to a player.
     aliases: [tell, whisper, w, pm]
-    permission: neonmsg.use
   reply:
     description: Reply to the last player who messaged you.
     aliases: [r]
-    permission: neonmsg.use
   togglemsg:
     description: Toggle receiving private messages.
     aliases: [msgtoggle]
-    permission: neonmsg.use
   devmsg:
     description: Send a test message (even to yourself).
-    permission: neonmsg.admin
 
 permissions:
   neonmsg.use:
