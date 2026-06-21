@@ -1,0 +1,34 @@
+# NeonMsg - Custom Styling and Configuration
+# Color formats use Adventure MiniMessage tags (e.g., <#5E6D3C>, <aqua>, <bold>, etc.)
+
+# The base color (default: warm dark olive/gold)
+base-color: "<#5E6D3C>"
+
+# The accent color (default: bright neon cyan)
+accent-color: "<#55ffff>"
+
+# Message format styles
+# Available placeholders: {sender}, {receiver}, {message}, {base}, {accent}
+format:
+  send: "{base}[{accent}Msg{base}] To {accent}{receiver}{base} » {accent}{message}"
+  receive: "{base}[{accent}Msg{base}] From {accent}{sender}{base} « {accent}{message}"
+  spy: "{base}[{accent}Spy{base}] {sender} -> {receiver}: {message}"
+
+# Sounds played on message receipt
+sound:
+  enabled: true
+  # Sound type from Spigot Bukkit Sound enum (must be uppercase)
+  type: "BLOCK_NOTE_BLOCK_BELL"
+  volume: 1.0
+  pitch: 1.5
+
+# Messages
+messages:
+  toggled-off: "<red>You have disabled private messages.</red>"
+  toggled-on: "<green>You have enabled private messages.</green>"
+  target-toggled-off: "<red>That player has private messages disabled.</red>"
+  no-reply: "<red>You have no one to reply to.</red>"
+  player-offline: "<red>That player is offline.</red>"
+  usage-msg: "<red>Usage: /msg <player> <message></red>"
+  usage-reply: "<red>Usage: /reply <message></red>"
+  self-msg: "<red>You cannot message yourself!</red>"
