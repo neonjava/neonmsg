@@ -50,7 +50,7 @@ public class NeonMsg extends JavaPlugin implements CommandExecutor, TabCompleter
         Objects.requireNonNull(getCommand("msg")).setExecutor(this);
         Objects.requireNonNull(getCommand("msg")).setTabCompleter(this);
         Objects.requireNonNull(getCommand("reply")).setExecutor(this);
-        Objects.requireNonNull(getCommand("togglemsg")).setExecutor(this);
+        Objects.requireNonNull(getCommand("msgtoggle")).setExecutor(this);
         Objects.requireNonNull(getCommand("devmsg")).setExecutor(this);
         Objects.requireNonNull(getCommand("devmsg")).setTabCompleter(this);
 
@@ -94,7 +94,7 @@ public class NeonMsg extends JavaPlugin implements CommandExecutor, TabCompleter
 
         Player player = (Player) sender;
 
-        if (command.getName().equalsIgnoreCase("togglemsg")) {
+        if (command.getName().equalsIgnoreCase("msgtoggle")) {
             UUID uuid = player.getUniqueId();
             if (disabledPlayers.contains(uuid)) {
                 disabledPlayers.remove(uuid);

@@ -13,9 +13,9 @@ commands:
   reply:
     description: Reply to the last player who messaged you.
     aliases: [r]
-  togglemsg:
+  msgtoggle:
     description: Toggle receiving private messages.
-    aliases: [msgtoggle]
+    aliases: [togglemsg]
   devmsg:
     description: Send a test message (even to yourself).
 
