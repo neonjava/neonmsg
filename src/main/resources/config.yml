@@ -32,3 +32,5 @@ messages:
   usage-msg: "<red>Usage: /msg <player> <message></red>"
   usage-reply: "<red>Usage: /reply <message></red>"
   self-msg: "<red>You cannot message yourself!</red>"
+  cooldown: "<red>Please wait {time} seconds before sending another message.</red>"
+
